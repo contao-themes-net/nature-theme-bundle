@@ -10,7 +10,7 @@ Types of changes
     Security in case of vulnerabilities.
 )
 
-## [2.8.2](https://github.com/contao-themes-net/nature-theme-bundle/tree/2.8.2) – 2026-11-27
+## [2.8.2](https://github.com/contao-themes-net/nature-theme-bundle/tree/2.8.2) – 2026-12-03
 
 - [Fixed] Fix "Expected … got Initial files folder migration - NATURE Theme" error during the initial migration in Contao 5.7 (theme files are now copied together with the demo data)
 
